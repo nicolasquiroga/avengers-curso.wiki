@@ -1,3 +1,3 @@
-## Home
+## [Home](Home)
 
-## 1. Instalaciones
+### 1. [Instalaciones](Instalaciones)
